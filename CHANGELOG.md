@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.2.4](https://github.com/calmcacil/CalmsToolkit/compare/v1.2.3...v1.2.4) (2026-12-09)
+
+
+### Bug Fixes
+
+* **deps:** update Go to 1.27.4 ([#86](https://github.com/calmcacil/CalmsToolkit/issues/86)) ([d51aee6](https://github.com/calmcacil/CalmsToolkit/commit/d51aee682be5d2455f10ab1bfef235060488da75))
+
 ## [1.2.3](https://github.com/calmcacil/CalmsToolkit/compare/v1.2.2...v1.2.3) (2026-07-16)
 
 
