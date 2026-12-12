@@ -65,7 +65,7 @@ The default `GITHUB_TOKEN` stays read-only. The release app should be installed 
 - There is no `pull_request_target`, privileged checkout of pull-request code, or self-hosted runner assumption.
 - Pull-request jobs receive no secrets and only a read-only token. Shell interpolation uses environment variables rather than embedding untrusted PR fields in scripts.
 - No pull-request artifact is consumed by a privileged workflow. Release binaries are built from an immutable tag created on protected `main`.
-- Go's module cache is managed by `setup-go`. Fork pull requests can restore eligible caches but cannot write repository caches, limiting cache-poisoning risk.
+- CI uses setup-go caching; tagged releases disable it. CI and CodeQL checkouts do not retain credentials.
 - Release credentials use a short-lived GitHub App token rather than a long-lived PAT. OIDC is unnecessary because no external package registry or cloud provider is used.
 - Dependabot keeps action SHAs and Go dependencies reviewable and current.
 - License checking in dependency review is deliberately disabled: automated license classification is noisy for this small binary, while vulnerability severity `moderate` or above is enforced.

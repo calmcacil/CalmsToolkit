@@ -6,7 +6,8 @@
 - golangci-lint, actionlint, module verification, architecture/documentation checks, dependency review, and CodeQL are now enforced.
 - All actions are pinned to immutable SHAs and workflows use explicit least-privilege permissions.
 - Superseded pull-request runs are cancelled; Go dependency caching remains enabled.
-- Dependabot now proposes weekly grouped Go and Actions updates.
+- Dependabot owns one weekly group for Go and Actions. Renovate is disabled.
+- The release token explicitly requests only repository contents and pull request write permissions for CalmsToolkit. Checkouts discard credentials, and the release build does not use the CI Go cache.
 - Release Please now prepares semantic release pull requests, and GoReleaser attaches Linux archives and checksums after a release is created.
 - Public version history starts at `v1.0.0`; private v6/v7 labels were removed from the changelog.
 - The repository is now MIT licensed.
